@@ -17,14 +17,14 @@ Jumlah file TXT : 21
      20 zip
 
 [UKURAN DIREKTORI TOTAL]
-204K	/home/putra/project_sistem_operasi_alip
+204K	/home/kente/project_sistem_operasi_alip
 
 [WC: Informasi README.md]
- 136  419 3770 /home/putra/project_sistem_operasi_alip/README.md
+ 136  419 3770 /home/kente/project_sistem_operasi_alip/README.md
 
 [DAFTAR FILE TERBARU]
 total 28
--rw-rw-r-- 1 putra putra  472 Nov 17 12:58 report.txt
-drwxrwxr-x 2 putra putra 4096 Nov 17 12:58 logs
-drwxrwxr-x 2 putra putra 4096 Nov 17 12:58 src
--rw-rw-r-- 1 putra putra 3770 Nov 17 12:57 README.md
+-rw-rw-r-- 1 kente kente  472 Nov 17 12:58 report.txt
+drwxrwxr-x 2 kente kente 4096 Nov 17 12:58 logs
+drwxrwxr-x 2 kente kente 4096 Nov 17 12:58 src
+-rw-rw-r-- 1 kente kente 3770 Nov 17 12:57 README.md
